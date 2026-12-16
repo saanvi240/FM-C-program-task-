@@ -11,9 +11,9 @@ int main(){
 }
 void eo(int n){
     if( n%2 == 0){
-        printf("%d is an even number \n",n);
+        printf("%d is EVEN number \n",n);
     }else{
-        printf("%d is an odd number \n",n);
+        printf("%d is ODD number \n",n);
     }
 }
 
