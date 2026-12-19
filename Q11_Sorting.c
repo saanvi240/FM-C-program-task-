@@ -1,7 +1,7 @@
 #include <stdio.h>
 
 int main() {
-    int n, temp, min_idx, choice;
+    int n, t, min, choice;
 
     printf("Enter number of elements: ");
     scanf("%d", &n);
@@ -22,9 +22,9 @@ int main() {
             for (int i = 0; i < n - 1; i++) {
                 for (int j = 0; j < n - i - 1; j++) {
                     if (arr[j] > arr[j + 1]) {
-                        temp = arr[j];
+                        t = arr[j];
                         arr[j] = arr[j + 1];
-                        arr[j + 1] = temp;
+                        arr[j + 1] = t;
                     }
                 }
             }
@@ -32,15 +32,15 @@ int main() {
 
         case 2:
             for (int i = 0; i < n - 1; i++) {
-                min_idx = i;
+                min = i;
                 for (int j = i + 1; j < n; j++) {
-                    if (arr[j] < arr[min_idx]) {
-                        min_idx = j;
+                    if (arr[j] < arr[min]) {
+                        min = j;
                     }
                 }
-                temp = arr[i];
-                arr[i] = arr[min_idx];
-                arr[min_idx] = temp;
+                t = arr[i];
+                arr[i] = arr[min];
+                arr[min] = t;
             }
             break;
 
